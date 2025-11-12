@@ -8,14 +8,6 @@ While the source code for this project is currently **private**, you are encoura
 
 ---
 
-## 🚀 Demo Highlights  
-- Live interactive web version running on Vercel  
-- [Feature 1: describe a core feature]  
-- [Feature 2: describe another core feature]  
-- [Feature 3: describe what makes it interesting]
-
----
-
 ## 🔒 Source Code  
 This project’s source repository is set to **private** at the moment.  
 If you’d like to collaborate, review the code, or contribute in some way — feel free to reach out!
